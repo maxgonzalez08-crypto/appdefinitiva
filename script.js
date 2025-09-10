@@ -23,7 +23,7 @@ import {
 import { translations, getCurrentLanguage, setLanguage, t } from './translations.js';
 import { CONFIG } from './config.js';
 
-class FinanQuest {
+class FinCat {
     constructor() {
         this.userData = this.loadUserData();
         this.groupData = this.loadGroupData();
@@ -1002,21 +1002,28 @@ class FinanQuest {
                         get question() { return t('whatIsBudget'); },
                         optionKeys: ['budgetPlan', 'bankAccount', 'creditCard'],
                         get options() { return [t('budgetPlan'), t('bankAccount'), t('creditCard')]; },
-                        correct: 0
+                        correct: 0,
+                        explanationKey: 'whatIsBudgetExplanation',
+                        get correctExplanation() { return t('whatIsBudgetCorrect'); },
+                        get incorrectExplanation() { return t('whatIsBudgetIncorrect'); }
                     },
                     {
                         questionKey: 'budgetFirstStep',
                         get question() { return t('budgetFirstStep'); },
                         optionKeys: ['buyThings', 'trackMoney', 'getCreditCard'],
                         get options() { return [t('buyThings'), t('trackMoney'), t('getCreditCard')]; },
-                        correct: 1
+                        correct: 1,
+                        get correctExplanation() { return t('budgetFirstStepCorrect'); },
+                        get incorrectExplanation() { return t('budgetFirstStepIncorrect'); }
                     },
                     {
                         questionKey: 'savingsPercentage',
                         get question() { return t('savingsPercentage'); },
                         optionKeys: ['fivePercent', 'tenToTwenty', 'fiftyPercent'],
                         get options() { return [t('fivePercent'), t('tenToTwenty'), t('fiftyPercent')]; },
-                        correct: 1
+                        correct: 1,
+                        get correctExplanation() { return t('savingsPercentageCorrect'); },
+                        get incorrectExplanation() { return t('savingsPercentageIncorrect'); }
                     }
                 ]
             },
@@ -1034,7 +1041,9 @@ class FinanQuest {
                             t('payYourselfFirst') || 'Pay yourself first - save before spending', 
                             t('saveOnlyExtra') || 'Only save extra money from bonuses'
                         ]; },
-                        correct: 1
+                        correct: 1,
+                        get correctExplanation() { return t('bestSavingStrategyCorrect'); },
+                        get incorrectExplanation() { return t('bestSavingStrategyIncorrect'); }
                     },
                     {
                         questionKey: 'emergencyFund',
@@ -1045,7 +1054,9 @@ class FinanQuest {
                             t('emergencyFundCorrect') || 'Money for unexpected expenses', 
                             t('emergencyFundShopping') || 'Money for shopping'
                         ]; },
-                        correct: 1
+                        correct: 1,
+                        get correctExplanation() { return t('emergencyFundAnswerCorrect'); },
+                        get incorrectExplanation() { return t('emergencyFundAnswerIncorrect'); }
                     },
                     {
                         questionKey: 'emergencyFundAmount',
@@ -1056,7 +1067,9 @@ class FinanQuest {
                             t('threeToSixMonths') || '3-6 months of expenses', 
                             t('oneYear') || '1 year of expenses'
                         ]; },
-                        correct: 1
+                        correct: 1,
+                        get correctExplanation() { return t('emergencyFundAmountCorrect'); },
+                        get incorrectExplanation() { return t('emergencyFundAmountIncorrect'); }
                     }
                 ]
             },
@@ -1074,7 +1087,9 @@ class FinanQuest {
                             t('interestCost') || 'Cost of borrowing money', 
                             t('interestAccount') || 'A type of savings account'
                         ]; },
-                        correct: 1
+                        correct: 1,
+                        get correctExplanation() { return t('whatIsInterestCorrect'); },
+                        get incorrectExplanation() { return t('whatIsInterestIncorrect'); }
                     },
                     {
                         questionKey: 'debtPayoffStrategy',
@@ -1085,7 +1100,9 @@ class FinanQuest {
                             t('payHighestInterestFirst') || 'Pay off highest interest rate first', 
                             t('payNewestFirst') || 'Pay off newest debt first'
                         ]; },
-                        correct: 1
+                        correct: 1,
+                        get correctExplanation() { return t('debtPayoffStrategyCorrect'); },
+                        get incorrectExplanation() { return t('debtPayoffStrategyIncorrect'); }
                     },
                     {
                         questionKey: 'creditScore',
@@ -1096,7 +1113,9 @@ class FinanQuest {
                             t('paymentHistory') || 'Payment history and credit utilization', 
                             t('incomeLevel') || 'Your income level'
                         ]; },
-                        correct: 1
+                        correct: 1,
+                        get correctExplanation() { return t('creditScoreCorrect'); },
+                        get incorrectExplanation() { return t('creditScoreIncorrect'); }
                     }
                 ]
             },
@@ -1114,7 +1133,9 @@ class FinanQuest {
                             t('buyingAssets') || 'Buying assets to grow wealth over time', 
                             t('spendingMoney') || 'Spending money on luxury items'
                         ]; },
-                        correct: 1
+                        correct: 1,
+                        get correctExplanation() { return t('whatIsInvestingCorrect'); },
+                        get incorrectExplanation() { return t('whatIsInvestingIncorrect'); }
                     },
                     {
                         questionKey: 'riskReward',
@@ -1125,7 +1146,9 @@ class FinanQuest {
                             t('higherRiskHigherReward') || 'Higher risk typically means higher potential reward', 
                             t('lowerRiskHigherReward') || 'Lower risk means higher reward'
                         ]; },
-                        correct: 1
+                        correct: 1,
+                        get correctExplanation() { return t('riskRewardCorrect'); },
+                        get incorrectExplanation() { return t('riskRewardIncorrect'); }
                     },
                     {
                         questionKey: 'diversification',
@@ -1136,7 +1159,9 @@ class FinanQuest {
                             t('spreadInvestments') || 'Spreading investments across different assets', 
                             t('buyExpensive') || 'Only buying expensive investments'
                         ]; },
-                        correct: 1
+                        correct: 1,
+                        get correctExplanation() { return t('diversificationCorrect'); },
+                        get incorrectExplanation() { return t('diversificationIncorrect'); }
                     }
                 ]
             },
@@ -1154,7 +1179,9 @@ class FinanQuest {
                             t('basicFood') || 'Basic food and shelter', 
                             t('designerClothes') || 'Designer clothes'
                         ]; },
-                        correct: 1
+                        correct: 1,
+                        get correctExplanation() { return t('needsVsWantsCorrect'); },
+                        get incorrectExplanation() { return t('needsVsWantsIncorrect'); }
                     },
                     {
                         questionKey: 'compoundInterest',
@@ -1165,7 +1192,9 @@ class FinanQuest {
                             t('interestOnInterest') || 'Interest earned on both principal and previous interest', 
                             t('noInterest') || 'Interest that doesn\'t grow'
                         ]; },
-                        correct: 1
+                        correct: 1,
+                        get correctExplanation() { return t('compoundInterestCorrect'); },
+                        get incorrectExplanation() { return t('compoundInterestIncorrect'); }
                     },
                     {
                         questionKey: 'financialGoals',
@@ -1176,7 +1205,193 @@ class FinanQuest {
                             t('specificMeasurable') || 'Specific, measurable, and time-bound', 
                             t('impossible') || 'Impossible to achieve'
                         ]; },
-                        correct: 1
+                        correct: 1,
+                        get correctExplanation() { return t('financialGoalsCorrect'); },
+                        get incorrectExplanation() { return t('financialGoalsIncorrect'); }
+                    }
+                ]
+            },
+            {
+                id: 'budgeting_503020',
+                titleKey: 'budgeting503020',
+                get title() { return t('budgeting503020') || '50/30/20 Budgeting Rule'; },
+                questions: [
+                    {
+                        questionKey: 'whatIs503020Rule',
+                        get question() { return t('whatIs503020Rule') || 'What is the 50/30/20 budgeting rule?'; },
+                        optionKeys: ['fiftyNeeds', 'fiftyWants', 'fiftySavings'],
+                        get options() { return [
+                            t('fiftyNeeds') || '50% needs, 30% wants, 20% savings', 
+                            t('fiftyWants') || '50% wants, 30% needs, 20% savings', 
+                            t('fiftySavings') || '50% savings, 30% needs, 20% wants'
+                        ]; },
+                        correct: 0,
+                        get correctExplanation() { return t('whatIs503020RuleCorrect'); },
+                        get incorrectExplanation() { return t('whatIs503020RuleIncorrect'); }
+                    },
+                    {
+                        questionKey: 'classifyHousing',
+                        get question() { return t('classifyHousing') || 'In the 50/30/20 rule, where does rent/housing cost belong?'; },
+                        optionKeys: ['needsCategory', 'wantsCategory', 'savingsCategory'],
+                        get options() { return [
+                            t('needsCategory') || 'Needs (50%)', 
+                            t('wantsCategory') || 'Wants (30%)', 
+                            t('savingsCategory') || 'Savings (20%)'
+                        ]; },
+                        correct: 0,
+                        get correctExplanation() { return t('classifyHousingCorrect'); },
+                        get incorrectExplanation() { return t('classifyHousingIncorrect'); }
+                    },
+                    {
+                        questionKey: 'classifyDining',
+                        get question() { return t('classifyDining') || 'In the 50/30/20 rule, where does dining out belong?'; },
+                        optionKeys: ['needsCategory', 'wantsCategory', 'savingsCategory'],
+                        get options() { return [
+                            t('needsCategory') || 'Needs (50%)', 
+                            t('wantsCategory') || 'Wants (30%)', 
+                            t('savingsCategory') || 'Savings (20%)'
+                        ]; },
+                        correct: 1,
+                        get correctExplanation() { return t('classifyDiningCorrect'); },
+                        get incorrectExplanation() { return t('classifyDiningIncorrect'); }
+                    }
+                ]
+            },
+            {
+                id: 'investment_compound',
+                titleKey: 'investmentCompound',
+                get title() { return t('investmentCompound') || 'Investment & Compound Interest'; },
+                questions: [
+                    {
+                        questionKey: 'savingVsInvesting',
+                        get question() { return t('savingVsInvesting') || 'What is the main difference between saving and investing?'; },
+                        optionKeys: ['savingRisk', 'investingGrowth', 'noSecondDifference'],
+                        get options() { return [
+                            t('savingRisk') || 'Saving has more risk than investing', 
+                            t('investingGrowth') || 'Investing offers potential for higher long-term growth', 
+                            t('noSecondDifference') || 'There is no significant difference'
+                        ]; },
+                        correct: 1,
+                        get correctExplanation() { return t('savingVsInvestingCorrect'); },
+                        get incorrectExplanation() { return t('savingVsInvestingIncorrect'); }
+                    },
+                    {
+                        questionKey: 'compoundGrowth',
+                        get question() { return t('compoundGrowth') || 'If you invest €1000 at 7% annual return, approximately how much will you have after 20 years with compound interest?'; },
+                        optionKeys: ['twothousand400', 'threethousand870', 'fivethousand'],
+                        get options() { return [
+                            t('twothousand400') || '€2,400', 
+                            t('threethousand870') || '€3,870', 
+                            t('fivethousand') || '€5,000'
+                        ]; },
+                        correct: 1,
+                        get correctExplanation() { return t('compoundGrowthCorrect'); },
+                        get incorrectExplanation() { return t('compoundGrowthIncorrect'); }
+                    },
+                    {
+                        questionKey: 'startInvestingWhen',
+                        get question() { return t('startInvestingWhen') || 'When is the best time to start investing?'; },
+                        optionKeys: ['whenRich', 'asEarlyAsPossible', 'beforeRetirement'],
+                        get options() { return [
+                            t('whenRich') || 'When you become wealthy', 
+                            t('asEarlyAsPossible') || 'As early as possible to benefit from compound interest', 
+                            t('beforeRetirement') || 'Only a few years before retirement'
+                        ]; },
+                        correct: 1,
+                        get correctExplanation() { return t('startInvestingWhenCorrect'); },
+                        get incorrectExplanation() { return t('startInvestingWhenIncorrect'); }
+                    }
+                ]
+            },
+            {
+                id: 'time_planning',
+                titleKey: 'timePlanning',
+                get title() { return t('timePlanning') || 'Financial Time Planning'; },
+                questions: [
+                    {
+                        questionKey: 'shortTermGoal',
+                        get question() { return t('shortTermGoal') || 'Which of these is a short-term financial goal (less than 1 year)?'; },
+                        optionKeys: ['buyingPhone', 'buyingHouse', 'retirement'],
+                        get options() { return [
+                            t('buyingPhone') || 'Saving for a new phone', 
+                            t('buyingHouse') || 'Buying a house', 
+                            t('retirement') || 'Retirement planning'
+                        ]; },
+                        correct: 0,
+                        get correctExplanation() { return t('shortTermGoalCorrect'); },
+                        get incorrectExplanation() { return t('shortTermGoalIncorrect'); }
+                    },
+                    {
+                        questionKey: 'mediumTermGoal',
+                        get question() { return t('mediumTermGoal') || 'Which of these is a medium-term financial goal (1-5 years)?'; },
+                        optionKeys: ['vacationFund', 'carPurchase', 'collegeEducation'],
+                        get options() { return [
+                            t('vacationFund') || 'Building a vacation fund', 
+                            t('carPurchase') || 'Saving for a car', 
+                            t('collegeEducation') || 'Saving for college education'
+                        ]; },
+                        correct: 1,
+                        get correctExplanation() { return t('mediumTermGoalCorrect'); },
+                        get incorrectExplanation() { return t('mediumTermGoalIncorrect'); }
+                    },
+                    {
+                        questionKey: 'longTermGoal',
+                        get question() { return t('longTermGoal') || 'Which of these is a long-term financial goal (5+ years)?'; },
+                        optionKeys: ['emergencyFund', 'homeDownPayment', 'retirementSaving'],
+                        get options() { return [
+                            t('emergencyFund') || 'Building an emergency fund', 
+                            t('homeDownPayment') || 'Saving for a home down payment', 
+                            t('retirementSaving') || 'Retirement savings'
+                        ]; },
+                        correct: 2,
+                        get correctExplanation() { return t('longTermGoalCorrect'); },
+                        get incorrectExplanation() { return t('longTermGoalIncorrect'); }
+                    }
+                ]
+            },
+            {
+                id: 'financial_concepts',
+                titleKey: 'financialConcepts',
+                get title() { return t('financialConcepts') || 'Basic Financial Concepts'; },
+                questions: [
+                    {
+                        questionKey: 'whatIsLiquidity',
+                        get question() { return t('whatIsLiquidity') || 'What does "liquidity" mean in finance?'; },
+                        optionKeys: ['moneyInBank', 'howQuicklyConvertToCash', 'totalWealth'],
+                        get options() { return [
+                            t('moneyInBank') || 'How much money you have in the bank', 
+                            t('howQuicklyConvertToCash') || 'How quickly an asset can be converted to cash', 
+                            t('totalWealth') || 'Your total wealth'
+                        ]; },
+                        correct: 1,
+                        get correctExplanation() { return t('whatIsLiquidityCorrect'); },
+                        get incorrectExplanation() { return t('whatIsLiquidityIncorrect'); }
+                    },
+                    {
+                        questionKey: 'positiveBalance',
+                        get question() { return t('positiveBalance') || 'What does it mean to have a positive financial balance?'; },
+                        optionKeys: ['incomeGreaterThanExpenses', 'havingCredit', 'noDebt'],
+                        get options() { return [
+                            t('incomeGreaterThanExpenses') || 'Your income is greater than your expenses', 
+                            t('havingCredit') || 'Having access to credit cards', 
+                            t('noDebt') || 'Having no debt'
+                        ]; },
+                        correct: 0,
+                        get correctExplanation() { return t('positiveBalanceCorrect'); },
+                        get incorrectExplanation() { return t('positiveBalanceIncorrect'); }
+                    },
+                    {
+                        questionKey: 'responsibleConsumption',
+                        get question() { return t('responsibleConsumption') || 'What is the key principle of responsible consumption?'; },
+                        optionKeys: ['buyEverything', 'spendWithinMeans', 'alwaysBuyCheapest'],
+                        get options() { return [
+                            t('buyEverything') || 'Buy everything you want', 
+                            t('spendWithinMeans') || 'Spend within your means and consider long-term impact', 
+                            t('alwaysBuyCheapest') || 'Always buy the cheapest option'
+                        ]; },
+                        correct: 1,
+                        get correctExplanation() { return t('responsibleConsumptionCorrect'); },
+                        get incorrectExplanation() { return t('responsibleConsumptionIncorrect'); }
                     }
                 ]
             }
@@ -1248,6 +1463,7 @@ class FinanQuest {
                         </label>`
                     ).join('')}
                 </div>
+                <div class="quiz-feedback" id="quizFeedback" style="display: none; margin-top: 1rem; padding: 1rem; border-radius: 8px;"></div>
             </div>
             <div class="quiz-actions" style="margin-top: 2rem; display: flex; gap: 1rem; justify-content: center;">
                 ${this.currentQuestionIndex > 0 ? `<button class="btn btn-secondary" id="quizBackBtn">${t('back') || 'Back'}</button>` : ''}
@@ -1260,10 +1476,22 @@ class FinanQuest {
         // Add event listeners for options
         document.querySelectorAll('.quiz-option').forEach(option => {
             option.addEventListener('click', () => {
-                document.querySelectorAll('.quiz-option').forEach(opt => opt.classList.remove('selected'));
+                const selectedIndex = parseInt(option.dataset.index);
+                
+                // Remove previous selections
+                document.querySelectorAll('.quiz-option').forEach(opt => {
+                    opt.classList.remove('selected');
+                });
+                
+                // Mark selected option
                 option.classList.add('selected');
                 option.querySelector('input').checked = true;
-                document.getElementById('quizNextBtn').disabled = false;
+                
+                // Store current selection but don't show feedback yet
+                this.currentSelection = selectedIndex;
+                
+                // Show confirmation button instead of next button
+                this.showConfirmationStep();
             });
         });
 
@@ -1276,20 +1504,117 @@ class FinanQuest {
             });
         }
 
-        // Add event listener for next button
-        document.getElementById('quizNextBtn').addEventListener('click', () => {
-            const selectedAnswer = document.querySelector('input[name="answer"]:checked');
-            if (selectedAnswer) {
-                this.quizAnswers.push(parseInt(selectedAnswer.value));
-
-                if (this.currentQuestionIndex < this.currentQuiz.questions.length - 1) {
-                    this.currentQuestionIndex++;
-                    this.showQuizQuestion();
-                } else {
-                    this.finishQuiz();
-                }
+        // Add event listener for next button (after feedback)
+        document.getElementById('quizNextBtn')?.addEventListener('click', () => {
+            if (this.currentQuestionIndex < this.currentQuiz.questions.length - 1) {
+                this.currentQuestionIndex++;
+                this.showQuizQuestion();
+            } else {
+                this.finishQuiz();
             }
         });
+    }
+    
+    showConfirmationStep() {
+        const question = this.currentQuiz.questions[this.currentQuestionIndex];
+        
+        // Update button to show confirmation
+        const nextBtn = document.getElementById('quizNextBtn');
+        nextBtn.textContent = t('confirmAnswer') || 'Confirm Answer';
+        nextBtn.disabled = false;
+        nextBtn.className = 'btn btn-warning';
+        
+        // Remove old event listeners and add confirmation listener
+        const newBtn = nextBtn.cloneNode(true);
+        nextBtn.parentNode.replaceChild(newBtn, nextBtn);
+        
+        document.getElementById('quizNextBtn').addEventListener('click', () => {
+            const isCorrect = this.currentSelection === question.correct;
+            this.quizAnswers.push(this.currentSelection);
+            this.showFeedbackScreen(question, this.currentSelection, isCorrect);
+        });
+    }
+    
+    showFeedbackScreen(question, selectedIndex, isCorrect) {
+        // Clear quiz content and show feedback screen
+        document.getElementById('quizContent').innerHTML = `
+            <div class="feedback-screen">
+                <div class="feedback-header">
+                    <div class="feedback-icon ${isCorrect ? 'feedback-correct-icon' : 'feedback-incorrect-icon'}">
+                        ${isCorrect ? '🎉' : '😅'}
+                    </div>
+                    <h2>${isCorrect ? (t('correct') || 'Correct!') : (t('incorrect') || 'Not quite!')}</h2>
+                </div>
+                
+                <div class="feedback-body">
+                    <div class="question-review">
+                        <h3>${question.question}</h3>
+                        <div class="answer-review">
+                            <div class="selected-answer ${isCorrect ? 'correct' : 'incorrect'}">
+                                <span class="answer-label">${t('yourAnswer') || 'Your answer:'}</span>
+                                <span class="answer-text">${question.options[selectedIndex]}</span>
+                                ${isCorrect ? '✅' : '❌'}
+                            </div>
+                            ${!isCorrect ? `
+                                <div class="correct-answer correct">
+                                    <span class="answer-label">${t('correctAnswer') || 'Correct answer:'}</span>
+                                    <span class="answer-text">${question.options[question.correct]}</span>
+                                    ✅
+                                </div>
+                            ` : ''}
+                        </div>
+                    </div>
+                    
+                    <div class="explanation-section">
+                        <h4>${t('explanation') || 'Explanation'}</h4>
+                        <p class="explanation-text">${isCorrect ? question.correctExplanation : question.incorrectExplanation}</p>
+                    </div>
+                </div>
+                
+                <div class="feedback-actions">
+                    <button class="btn btn-primary" id="continueBtn">
+                        ${this.currentQuestionIndex < this.currentQuiz.questions.length - 1 ? 
+                            (t('nextQuestion') || 'Next Question') : 
+                            (t('finishQuiz') || 'Finish Quiz')}
+                    </button>
+                </div>
+            </div>
+        `;
+        
+        // Add continue button listener
+        document.getElementById('continueBtn').addEventListener('click', () => {
+            if (this.currentQuestionIndex < this.currentQuiz.questions.length - 1) {
+                this.currentQuestionIndex++;
+                this.showQuizQuestion();
+            } else {
+                this.finishQuiz();
+            }
+        });
+    }
+    
+    showQuestionFeedback(question, selectedIndex, isCorrect) {
+        const feedbackElement = document.getElementById('quizFeedback');
+        const explanation = isCorrect ? question.correctExplanation : question.incorrectExplanation;
+        
+        feedbackElement.innerHTML = `
+            <div class="feedback-icon">
+                ${isCorrect ? '✅' : '❌'}
+            </div>
+            <div class="feedback-content">
+                <h4>${isCorrect ? (t('correct') || 'Correct!') : (t('incorrect') || 'Not quite!')}</h4>
+                <p>${explanation}</p>
+            </div>
+        `;
+        
+        feedbackElement.className = `quiz-feedback ${isCorrect ? 'feedback-correct' : 'feedback-incorrect'}`;
+        feedbackElement.style.display = 'flex';
+        feedbackElement.style.alignItems = 'flex-start';
+        feedbackElement.style.gap = '0.75rem';
+        
+        // Smooth scroll to feedback
+        setTimeout(() => {
+            feedbackElement.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+        }, 100);
     }
 
     async finishQuiz() {
@@ -2486,10 +2811,10 @@ XP: ${this.userData.xp}
 // Initialize the application
 let app;
 document.addEventListener('DOMContentLoaded', () => {
-    app = new FinanQuest();
+    app = new FinCat();
     // Make app globally accessible for event handlers
     window.app = app;
 });
 
 // Export for global access
-window.FinanQuest = FinanQuest;
+window.FinCat = FinCat;

@@ -35,7 +35,25 @@ async function supabaseRequest(endpoint, options = {}) {
         throw new Error(`Supabase API error: ${response.status} - ${error}`);
     }
 
-    return response.json();
+    // Check if response has content before parsing as JSON
+    const contentLength = response.headers.get('content-length');
+    const contentType = response.headers.get('content-type');
+    
+    if (contentLength === '0' || !contentType || !contentType.includes('application/json')) {
+        return null;
+    }
+
+    const text = await response.text();
+    if (!text || text.trim() === '') {
+        return null;
+    }
+
+    try {
+        return JSON.parse(text);
+    } catch (parseError) {
+        console.error('Failed to parse JSON response:', text);
+        throw new Error(`Invalid JSON response: ${parseError.message}`);
+    }
 }
 
 // User authentication functions

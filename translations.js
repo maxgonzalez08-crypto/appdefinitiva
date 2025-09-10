@@ -1,7 +1,7 @@
 export const translations = {
     en: {
         // Authentication
-        welcome: "Welcome to FinanQuest!",
+        welcome: "Welcome to FinCat!",
         signInMessage: "Sign in or create an account to begin your financial learning adventure",
         login: "Login",
         createAccount: "Create Account",
@@ -230,6 +230,12 @@ export const translations = {
         needSixtyPercent: "😔 You need 60% to pass. Try studying more!",
         earned: "earned",
         close: "Close",
+        
+        // New quiz flow translations
+        confirmAnswer: "Confirm Answer",
+        yourAnswer: "Your answer:",
+        correctAnswer: "Correct answer:",
+        explanation: "Explanation",
 
         // Additional quiz questions
         bestSavingStrategy: "What is the best strategy for saving money?",
@@ -271,6 +277,150 @@ export const translations = {
         interestEarning: "Money you earn from working",
         interestCost: "Cost of borrowing money",
         interestAccount: "A type of savings account",
+        
+        // Emergency Fund quiz translations
+        emergencyFund: "What is an emergency fund?",
+        emergencyFundVacation: "Money for vacations",
+        emergencyFundCorrect: "Money for unexpected expenses",
+        emergencyFundShopping: "Money for shopping",
+        emergencyFundAmount: "How much should you have in an emergency fund?",
+        oneMonth: "1 month of expenses",
+        threeToSixMonths: "3-6 months of expenses",
+        oneYear: "1 year of expenses",
+        
+        // Credit Score quiz translations
+        creditScore: "What factors affect your credit score the most?",
+        bankBalance: "Your bank balance",
+        paymentHistory: "Payment history and credit utilization",
+        incomeLevel: "Your income level",
+        
+        // New comprehensive quiz translations
+        // 50/30/20 Budgeting Rule
+        budgeting503020: "50/30/20 Budgeting Rule",
+        whatIs503020Rule: "What is the 50/30/20 budgeting rule?",
+        fiftyNeeds: "50% needs, 30% wants, 20% savings",
+        fiftyWants: "50% wants, 30% needs, 20% savings",
+        fiftySavings: "50% savings, 30% needs, 20% wants",
+        classifyHousing: "In the 50/30/20 rule, where does rent/housing cost belong?",
+        needsCategory: "Needs (50%)",
+        wantsCategory: "Wants (30%)",
+        savingsCategory: "Savings (20%)",
+        classifyDining: "In the 50/30/20 rule, where does dining out belong?",
+        
+        // Investment & Compound Interest
+        investmentCompound: "Investment & Compound Interest",
+        savingVsInvesting: "What is the main difference between saving and investing?",
+        savingRisk: "Saving has more risk than investing",
+        investingGrowth: "Investing offers potential for higher long-term growth",
+        noSecondDifference: "There is no significant difference",
+        compoundGrowth: "If you invest €1000 at 7% annual return, approximately how much will you have after 20 years with compound interest?",
+        twothousand400: "€2,400",
+        threethousand870: "€3,870",
+        fivethousand: "€5,000",
+        startInvestingWhen: "When is the best time to start investing?",
+        whenRich: "When you become wealthy",
+        asEarlyAsPossible: "As early as possible to benefit from compound interest",
+        beforeRetirement: "Only a few years before retirement",
+        
+        // Time Planning
+        timePlanning: "Financial Time Planning",
+        shortTermGoal: "Which of these is a short-term financial goal (less than 1 year)?",
+        buyingPhone: "Saving for a new phone",
+        buyingHouse: "Buying a house",
+        retirement: "Retirement planning",
+        mediumTermGoal: "Which of these is a medium-term financial goal (1-5 years)?",
+        vacationFund: "Building a vacation fund",
+        carPurchase: "Saving for a car",
+        collegeEducation: "Saving for college education",
+        longTermGoal: "Which of these is a long-term financial goal (5+ years)?",
+        homeDownPayment: "Saving for a home down payment",
+        retirementSaving: "Retirement savings",
+        
+        // Basic Financial Concepts
+        financialConcepts: "Basic Financial Concepts",
+        whatIsLiquidity: "What does 'liquidity' mean in finance?",
+        moneyInBank: "How much money you have in the bank",
+        howQuicklyConvertToCash: "How quickly an asset can be converted to cash",
+        totalWealth: "Your total wealth",
+        positiveBalance: "What does it mean to have a positive financial balance?",
+        incomeGreaterThanExpenses: "Your income is greater than your expenses",
+        havingCredit: "Having access to credit cards",
+        noDebt: "Having no debt",
+        responsibleConsumption: "What is the key principle of responsible consumption?",
+        buyEverything: "Buy everything you want",
+        spendWithinMeans: "Spend within your means and consider long-term impact",
+        alwaysBuyCheapest: "Always buy the cheapest option",
+        
+        // Feedback translations
+        correct: "Correct!",
+        incorrect: "Not quite!",
+        
+        // Quiz explanation translations
+        whatIsBudgetCorrect: "Great! A budget is indeed a plan for spending money. It helps you allocate your income to different categories and stay on track with your financial goals.",
+        whatIsBudgetIncorrect: "Not quite! A budget is a plan for spending money, not a bank account or credit card. It helps you manage your finances effectively.",
+        budgetFirstStepCorrect: "Excellent! Tracking your income and expenses is the foundation of any good budget. You need to know where your money comes from and where it goes.",
+        budgetFirstStepIncorrect: "Not quite! Before making any financial decisions, you should first track your income and expenses to understand your current financial situation.",
+        savingsPercentageCorrect: "Perfect! Financial experts recommend saving 10-20% of your income. This range allows for both emergency savings and long-term financial goals.",
+        savingsPercentageIncorrect: "Not quite! While any savings is good, experts recommend 10-20% of your income. This provides a good balance between current needs and future security.",
+        
+        bestSavingStrategyCorrect: "Excellent! 'Pay yourself first' means saving money before you spend on other things. This ensures you consistently build savings.",
+        bestSavingStrategyIncorrect: "Not quite! The best strategy is to 'pay yourself first' - save money before spending on other things. This ensures consistent saving habits.",
+        emergencyFundAnswerCorrect: "Great! An emergency fund is specifically for unexpected expenses like medical bills, car repairs, or job loss. It's your financial safety net.",
+        emergencyFundAnswerIncorrect: "Not quite! An emergency fund is for unexpected expenses, not planned purchases like vacations or shopping. It's your financial safety net.",
+        emergencyFundAmountCorrect: "Perfect! 3-6 months of expenses is the recommended emergency fund size. This covers most financial emergencies without being excessive.",
+        emergencyFundAmountIncorrect: "Not quite! Experts recommend 3-6 months of expenses for an emergency fund. One month might not be enough, while one year might be excessive.",
+        
+        whatIsInterestCorrect: "Correct! Interest is the cost of borrowing money. When you borrow, you pay interest; when you lend or save, you can earn interest.",
+        whatIsInterestIncorrect: "Not quite! Interest is the cost of borrowing money, not earnings from work or a type of account. It's what you pay when you borrow.",
+        debtPayoffStrategyCorrect: "Excellent! The avalanche method focuses on paying off debts with the highest interest rates first, saving you more money in the long run.",
+        debtPayoffStrategyIncorrect: "Not quite! The avalanche method pays off highest interest rate debts first, not smallest balances or newest debts. This saves the most money.",
+        creditScoreCorrect: "Great! Payment history and credit utilization are the most important factors in your credit score, accounting for about 65% of the calculation.",
+        creditScoreIncorrect: "Not quite! Your credit score is most affected by payment history and credit utilization, not bank balance or income level.",
+        
+        // New quiz explanations
+        whatIs503020RuleCorrect: "Excellent! The 50/30/20 rule allocates 50% to needs, 30% to wants, and 20% to savings. It's a simple framework for balanced budgeting.",
+        whatIs503020RuleIncorrect: "Not quite! The 50/30/20 rule suggests 50% for needs, 30% for wants, and 20% for savings - not the other way around.",
+        classifyHousingCorrect: "Correct! Housing costs like rent or mortgage are essential needs that belong in the 50% needs category of the 50/30/20 rule.",
+        classifyHousingIncorrect: "Not quite! Housing is a basic need, not a want or savings. It should be included in the 50% needs category.",
+        classifyDiningCorrect: "Right! Dining out is a lifestyle choice that belongs in the 30% wants category, unlike grocery shopping which would be a need.",
+        classifyDiningIncorrect: "Not quite! Dining out is typically considered a 'want' rather than a basic need. Groceries would be needs, but restaurant meals are wants.",
+        
+        savingVsInvestingCorrect: "Great! Investing offers potential for higher long-term growth compared to traditional savings accounts, though it comes with more risk.",
+        savingVsInvestingIncorrect: "Not quite! Investing typically offers higher growth potential than saving, and saving actually has lower risk than investing.",
+        compoundGrowthCorrect: "Excellent! With 7% annual return, €1000 grows to approximately €3,870 after 20 years thanks to compound interest - earning interest on your interest.",
+        compoundGrowthIncorrect: "Not quite! Compound interest is powerful - €1000 at 7% becomes about €3,870 after 20 years, much more than simple interest would provide.",
+        startInvestingWhenCorrect: "Perfect! Starting early maximizes the power of compound interest. Even small amounts invested early can grow significantly over time.",
+        startInvestingWhenIncorrect: "Not quite! Time is your greatest asset in investing. Starting early, even with small amounts, lets compound interest work its magic.",
+        
+        shortTermGoalCorrect: "Right! A new phone is typically a short-term goal that can be achieved within a year with focused saving.",
+        shortTermGoalIncorrect: "Not quite! Saving for a phone is usually a short-term goal (under 1 year), while houses and retirement are much longer-term goals.",
+        mediumTermGoalCorrect: "Excellent! A car purchase typically takes 1-5 years of planning and saving, making it a perfect medium-term financial goal.",
+        mediumTermGoalIncorrect: "Not quite! Saving for a car typically takes 1-5 years, making it a medium-term goal rather than short or long-term.",
+        longTermGoalCorrect: "Perfect! Retirement savings is definitely a long-term goal requiring decades of planning and consistent contributions.",
+        longTermGoalIncorrect: "Not quite! Retirement savings requires decades of planning, making it a long-term goal (5+ years, often 20-40 years).",
+        
+        whatIsLiquidityCorrect: "Correct! Liquidity refers to how quickly and easily an asset can be converted to cash without losing significant value.",
+        whatIsLiquidityIncorrect: "Not quite! Liquidity is about how quickly assets can become cash, not about total wealth or bank balances specifically.",
+        positiveBalanceCorrect: "Great! A positive financial balance means your income exceeds your expenses, allowing you to save and build wealth.",
+        positiveBalanceIncorrect: "Not quite! A positive balance specifically means income greater than expenses, not just having credit access or being debt-free.",
+        responsibleConsumptionCorrect: "Excellent! Responsible consumption means spending within your means while considering the long-term impact of your financial decisions.",
+        responsibleConsumptionIncorrect: "Not quite! Responsible consumption is about spending wisely within your means, not buying everything or always choosing the cheapest option.",
+        
+        // Missing Investment Basics Explanations
+        whatIsInvestingCorrect: "Great! Investing means buying assets like stocks, bonds, or real estate to grow wealth over time, rather than just saving in a bank account.",
+        whatIsInvestingIncorrect: "Not quite! Investing is about buying assets to grow wealth over time, not just saving money or spending on luxury items.",
+        riskRewardCorrect: "Perfect! In investing, higher risk investments typically offer higher potential rewards, but also higher potential losses.",
+        riskRewardIncorrect: "Not quite! There is indeed a relationship between risk and reward - higher risk investments usually offer higher potential returns.",
+        diversificationCorrect: "Excellent! Diversification means spreading your investments across different assets to reduce risk - don't put all your eggs in one basket!",
+        diversificationIncorrect: "Not quite! Diversification is about spreading investments across different assets, not concentrating in one type or buying expensive things.",
+        
+        // Missing Money Management Explanations
+        needsVsWantsCorrect: "Perfect! Basic food and shelter are fundamental needs necessary for survival, unlike wants which are nice to have but not essential.",
+        needsVsWantsIncorrect: "Not quite! Needs are essential items for survival like food and shelter, while latest phones and designer clothes are wants.",
+        compoundInterestCorrect: "Great! Compound interest is when you earn interest on both your original investment and on previously earned interest - it's incredibly powerful!",
+        compoundInterestIncorrect: "Not quite! Compound interest is special because it's interest earned on both principal and previous interest, making your money grow faster.",
+        financialGoalsCorrect: "Excellent! Good financial goals are specific, measurable, and time-bound. For example: 'Save €500 in 6 months' is much better than 'save money'.",
+        financialGoalsIncorrect: "Not quite! Good financial goals need to be specific, measurable, and time-bound rather than vague or impossible to achieve.",
 
         // AI Assistant
         aiFinancialAssistant: "AI Financial Assistant",
@@ -295,7 +445,7 @@ export const translations = {
 
     es: {
         // Authentication
-        welcome: "¡Bienvenido a FinanQuest!",
+        welcome: "¡Bienvenido a FinCat!",
         signInMessage: "Inicia sesión o crea una cuenta para comenzar tu aventura de aprendizaje financiero",
         login: "Iniciar Sesión",
         createAccount: "Crear Cuenta",
@@ -524,6 +674,12 @@ export const translations = {
         needSixtyPercent: "😔 Necesitas 60% para aprobar. ¡Intenta estudiar más!",
         earned: "ganado",
         close: "Cerrar",
+        
+        // New quiz flow translations
+        confirmAnswer: "Confirmar Respuesta",
+        yourAnswer: "Tu respuesta:",
+        correctAnswer: "Respuesta correcta:",
+        explanation: "Explicación",
 
         // Additional quiz questions
         bestSavingStrategy: "¿Cuál es la mejor estrategia para ahorrar dinero?",
@@ -565,6 +721,153 @@ export const translations = {
         interestEarning: "Dinero que ganas trabajando",
         interestCost: "Costo de pedir dinero prestado",
         interestAccount: "Un tipo de cuenta de ahorros",
+        
+        // Emergency Fund quiz translations
+        emergencyFund: "¿Qué es un fondo de emergencia?",
+        emergencyFundVacation: "Dinero para vacaciones",
+        emergencyFundCorrect: "Dinero para gastos inesperados",
+        emergencyFundShopping: "Dinero para compras",
+        emergencyFundAmount: "¿Cuánto deberías tener en un fondo de emergencia?",
+        oneMonth: "1 mes de gastos",
+        threeToSixMonths: "3-6 meses de gastos",
+        oneYear: "1 año de gastos",
+        
+        // Credit Score quiz translations
+        creditScore: "¿Qué factores afectan más tu puntaje de crédito?",
+        bankBalance: "Tu saldo bancario",
+        paymentHistory: "Historial de pagos y utilización de crédito",
+        incomeLevel: "Tu nivel de ingresos",
+        
+        // New comprehensive quiz translations
+        // 50/30/20 Budgeting Rule
+        budgeting503020: "Regla de Presupuesto 50/30/20",
+        whatIs503020Rule: "¿Qué es la regla de presupuesto 50/30/20?",
+        fiftyNeeds: "50% necesidades, 30% deseos, 20% ahorros",
+        fiftyWants: "50% deseos, 30% necesidades, 20% ahorros",
+        fiftySavings: "50% ahorros, 30% necesidades, 20% deseos",
+        classifyHousing: "En la regla 50/30/20, ¿a dónde pertenece el costo de alquiler/vivienda?",
+        needsCategory: "Necesidades (50%)",
+        wantsCategory: "Deseos (30%)",
+        savingsCategory: "Ahorros (20%)",
+        classifyDining: "En la regla 50/30/20, ¿a dónde pertenece comer fuera?",
+        
+        // Investment & Compound Interest
+        investmentCompound: "Inversión e Interés Compuesto",
+        savingVsInvesting: "¿Cuál es la principal diferencia entre ahorrar e invertir?",
+        savingRisk: "Ahorrar tiene más riesgo que invertir",
+        investingGrowth: "Invertir ofrece potencial para mayor crecimiento a largo plazo",
+        noSecondDifference: "No hay diferencia significativa",
+        compoundGrowth: "Si inviertes €1000 con 7% de retorno anual, ¿aproximadamente cuánto tendrás después de 20 años con interés compuesto?",
+        twothousand400: "€2,400",
+        threethousand870: "€3,870",
+        fivethousand: "€5,000",
+        startInvestingWhen: "¿Cuándo es el mejor momento para empezar a invertir?",
+        whenRich: "Cuando te vuelvas rico",
+        asEarlyAsPossible: "Lo antes posible para beneficiarse del interés compuesto",
+        beforeRetirement: "Solo unos años antes de jubilarse",
+        
+        // Time Planning
+        timePlanning: "Planificación Financiera Temporal",
+        shortTermGoal: "¿Cuál de estos es un objetivo financiero a corto plazo (menos de 1 año)?",
+        buyingPhone: "Ahorrar para un teléfono nuevo",
+        buyingHouse: "Comprar una casa",
+        retirement: "Planificación para la jubilación",
+        mediumTermGoal: "¿Cuál de estos es un objetivo financiero a mediano plazo (1-5 años)?",
+        vacationFund: "Crear un fondo de vacaciones",
+        carPurchase: "Ahorrar para un auto",
+        collegeEducation: "Ahorrar para educación universitaria",
+        longTermGoal: "¿Cuál de estos es un objetivo financiero a largo plazo (5+ años)?",
+        homeDownPayment: "Ahorrar para el enganche de una casa",
+        retirementSaving: "Ahorros para la jubilación",
+        
+        // Basic Financial Concepts
+        financialConcepts: "Conceptos Financieros Básicos",
+        whatIsLiquidity: "¿Qué significa 'liquidez' en finanzas?",
+        moneyInBank: "Cuánto dinero tienes en el banco",
+        howQuicklyConvertToCash: "Qué tan rápido se puede convertir un activo en efectivo",
+        totalWealth: "Tu riqueza total",
+        positiveBalance: "¿Qué significa tener un balance financiero positivo?",
+        incomeGreaterThanExpenses: "Tus ingresos son mayores que tus gastos",
+        havingCredit: "Tener acceso a tarjetas de crédito",
+        noDebt: "No tener deudas",
+        responsibleConsumption: "¿Cuál es el principio clave del consumo responsable?",
+        buyEverything: "Comprar todo lo que quieras",
+        spendWithinMeans: "Gastar dentro de tus posibilidades y considerar el impacto a largo plazo",
+        alwaysBuyCheapest: "Siempre comprar la opción más barata",
+        
+        // Feedback translations
+        correct: "¡Correcto!",
+        incorrect: "¡No es correcto!",
+        
+        // Quiz explanation translations
+        whatIsBudgetCorrect: "¡Excelente! Un presupuesto es efectivamente un plan para gastar dinero. Te ayuda a asignar tus ingresos a diferentes categorías y mantenerte en el camino hacia tus metas financieras.",
+        whatIsBudgetIncorrect: "¡No es correcto! Un presupuesto es un plan para gastar dinero, no una cuenta bancaria o tarjeta de crédito. Te ayuda a gestionar tus finanzas de manera efectiva.",
+        budgetFirstStepCorrect: "¡Perfecto! Rastrear tus ingresos y gastos es la base de cualquier buen presupuesto. Necesitas saber de dónde viene tu dinero y a dónde va.",
+        budgetFirstStepIncorrect: "¡No del todo! Antes de tomar decisiones financieras, primero debes rastrear tus ingresos y gastos para entender tu situación financiera actual.",
+        savingsPercentageCorrect: "¡Perfecto! Los expertos financieros recomiendan ahorrar del 10-20% de tus ingresos. Este rango permite tanto ahorros de emergencia como metas financieras a largo plazo.",
+        savingsPercentageIncorrect: "¡No exactamente! Aunque cualquier ahorro es bueno, los expertos recomiendan el 10-20% de tus ingresos. Esto proporciona un buen equilibrio entre necesidades actuales y seguridad futura.",
+        
+        bestSavingStrategyCorrect: "¡Excelente! 'Págate a ti primero' significa ahorrar dinero antes de gastarlo en otras cosas. Esto asegura que construyas ahorros consistentemente.",
+        bestSavingStrategyIncorrect: "¡No del todo! La mejor estrategia es 'pagarte a ti primero' - ahorrar dinero antes de gastar en otras cosas. Esto asegura hábitos de ahorro consistentes.",
+        emergencyFundAnswerCorrect: "¡Genial! Un fondo de emergencia es específicamente para gastos inesperados como facturas médicas, reparaciones del auto o pérdida de empleo. Es tu red de seguridad financiera.",
+        emergencyFundAnswerIncorrect: "¡No del todo! Un fondo de emergencia es para gastos inesperados, no para compras planificadas como vacaciones o compras. Es tu red de seguridad financiera.",
+        emergencyFundAmountCorrect: "¡Perfecto! 3-6 meses de gastos es el tamaño recomendado para un fondo de emergencia. Esto cubre la mayoría de emergencias financieras sin ser excesivo.",
+        emergencyFundAmountIncorrect: "¡No exactamente! Los expertos recomiendan 3-6 meses de gastos para un fondo de emergencia. Un mes podría no ser suficiente, mientras que un año podría ser excesivo.",
+        
+        whatIsInterestCorrect: "¡Correcto! El interés es el costo de pedir dinero prestado. Cuando pides prestado, pagas interés; cuando prestas o ahorras, puedes ganar interés.",
+        whatIsInterestIncorrect: "¡No del todo! El interés es el costo de pedir dinero prestado, no ganancias del trabajo o un tipo de cuenta. Es lo que pagas cuando pides prestado.",
+        debtPayoffStrategyCorrect: "¡Excelente! El método avalancha se enfoca en pagar primero las deudas con las tasas de interés más altas, ahorrando más dinero a largo plazo.",
+        debtPayoffStrategyIncorrect: "¡No del todo! El método avalancha paga primero las deudas con tasas de interés más altas, no los saldos más pequeños o deudas más nuevas. Esto ahorra más dinero.",
+        creditScoreCorrect: "¡Genial! El historial de pagos y la utilización de crédito son los factores más importantes en tu puntaje de crédito, representando aproximadamente el 65% del cálculo.",
+        creditScoreIncorrect: "¡No del todo! Tu puntaje de crédito se ve más afectado por el historial de pagos y la utilización de crédito, no el saldo bancario o el nivel de ingresos.",
+        
+        // New quiz explanations - 50/30/20 Budgeting Rule
+        whatIs503020RuleCorrect: "¡Excelente! La regla 50/30/20 asigna 50% a necesidades, 30% a deseos y 20% a ahorros. Es un marco simple para un presupuesto equilibrado.",
+        whatIs503020RuleIncorrect: "¡No del todo! La regla 50/30/20 sugiere 50% para necesidades, 30% para deseos y 20% para ahorros - no al revés.",
+        classifyHousingCorrect: "¡Correcto! Los costos de vivienda como alquiler o hipoteca son necesidades esenciales que pertenecen a la categoría del 50% de necesidades de la regla 50/30/20.",
+        classifyHousingIncorrect: "¡No del todo! La vivienda es una necesidad básica, no un deseo o ahorro. Debe incluirse en la categoría del 50% de necesidades.",
+        classifyDiningCorrect: "¡Correcto! Comer fuera es una elección de estilo de vida que pertenece a la categoría del 30% de deseos, a diferencia de comprar comestibles que sería una necesidad.",
+        classifyDiningIncorrect: "¡No del todo! Comer fuera se considera típicamente un 'deseo' en lugar de una necesidad básica. Los comestibles serían necesidades, pero las comidas en restaurantes son deseos.",
+        
+        // Investment & Compound Interest explanations
+        savingVsInvestingCorrect: "¡Genial! Invertir ofrece potencial para mayor crecimiento a largo plazo comparado con cuentas de ahorro tradicionales, aunque viene con más riesgo.",
+        savingVsInvestingIncorrect: "¡No del todo! Invertir típicamente ofrece mayor potencial de crecimiento que ahorrar, y ahorrar en realidad tiene menor riesgo que invertir.",
+        compoundGrowthCorrect: "¡Excelente! Con 7% de retorno anual, €1000 crece a aproximadamente €3,870 después de 20 años gracias al interés compuesto - ganando interés sobre tu interés.",
+        compoundGrowthIncorrect: "¡No del todo! El interés compuesto es poderoso - €1000 al 7% se convierte en aproximadamente €3,870 después de 20 años, mucho más de lo que proporcionaría el interés simple.",
+        startInvestingWhenCorrect: "¡Perfecto! Empezar temprano maximiza el poder del interés compuesto. Incluso pequeñas cantidades invertidas temprano pueden crecer significativamente con el tiempo.",
+        startInvestingWhenIncorrect: "¡No del todo! El tiempo es tu mayor activo en las inversiones. Empezar temprano, incluso con pequeñas cantidades, permite que el interés compuesto haga su magia.",
+        
+        // Time Planning explanations
+        shortTermGoalCorrect: "¡Correcto! Un teléfono nuevo es típicamente una meta a corto plazo que puede lograrse dentro de un año con ahorro enfocado.",
+        shortTermGoalIncorrect: "¡No del todo! Ahorrar para un teléfono es usualmente una meta a corto plazo (menos de 1 año), mientras que casas y jubilación son metas a mucho más largo plazo.",
+        mediumTermGoalCorrect: "¡Excelente! La compra de un auto típicamente toma de 1-5 años de planificación y ahorro, haciéndola una meta financiera a mediano plazo perfecta.",
+        mediumTermGoalIncorrect: "¡No del todo! Ahorrar para un auto típicamente toma de 1-5 años, haciéndola una meta a mediano plazo en lugar de corto o largo plazo.",
+        longTermGoalCorrect: "¡Perfecto! Los ahorros para la jubilación son definitivamente una meta a largo plazo que requiere décadas de planificación y contribuciones consistentes.",
+        longTermGoalIncorrect: "¡No del todo! Los ahorros para la jubilación requieren décadas de planificación, haciéndola una meta a largo plazo (5+ años, a menudo 20-40 años).",
+        
+        // Basic Financial Concepts explanations
+        whatIsLiquidityCorrect: "¡Correcto! La liquidez se refiere a qué tan rápida y fácilmente un activo puede convertirse en efectivo sin perder valor significativo.",
+        whatIsLiquidityIncorrect: "¡No del todo! La liquidez es sobre qué tan rápido los activos pueden convertirse en efectivo, no sobre riqueza total o saldos bancarios específicamente.",
+        positiveBalanceCorrect: "¡Genial! Un balance financiero positivo significa que tus ingresos exceden tus gastos, permitiéndote ahorrar y construir riqueza.",
+        positiveBalanceIncorrect: "¡No del todo! Un balance positivo específicamente significa ingresos mayores que gastos, no solo tener acceso a crédito o estar libre de deudas.",
+        responsibleConsumptionCorrect: "¡Excelente! El consumo responsable significa gastar dentro de tus posibilidades mientras consideras el impacto a largo plazo de tus decisiones financieras.",
+        responsibleConsumptionIncorrect: "¡No del todo! El consumo responsable es sobre gastar sabiamente dentro de tus medios, no comprar todo o siempre elegir la opción más barata.",
+        
+        // Missing Investment Basics Explanations
+        whatIsInvestingCorrect: "¡Genial! Invertir significa comprar activos como acciones, bonos o bienes raíces para hacer crecer la riqueza con el tiempo, en lugar de solo ahorrar en una cuenta bancaria.",
+        whatIsInvestingIncorrect: "¡No del todo! Invertir es sobre comprar activos para hacer crecer la riqueza con el tiempo, no solo ahorrar dinero o gastar en artículos de lujo.",
+        riskRewardCorrect: "¡Perfecto! En las inversiones, las inversiones de mayor riesgo típicamente ofrecen mayores recompensas potenciales, pero también mayores pérdidas potenciales.",
+        riskRewardIncorrect: "¡No del todo! De hecho hay una relación entre riesgo y recompensa - las inversiones de mayor riesgo usualmente ofrecen mayores retornos potenciales.",
+        diversificationCorrect: "¡Excelente! La diversificación significa distribuir tus inversiones entre diferentes activos para reducir el riesgo - ¡no pongas todos los huevos en una canasta!",
+        diversificationIncorrect: "¡No del todo! La diversificación es sobre distribuir inversiones entre diferentes activos, no concentrarse en un tipo o comprar cosas caras.",
+        
+        // Missing Money Management Explanations
+        needsVsWantsCorrect: "¡Perfecto! La comida básica y la vivienda son necesidades fundamentales necesarias para la supervivencia, a diferencia de los deseos que son buenos tener pero no esenciales.",
+        needsVsWantsIncorrect: "¡No del todo! Las necesidades son artículos esenciales para la supervivencia como comida y vivienda, mientras que los teléfonos últimos y ropa de diseñador son deseos.",
+        compoundInterestCorrect: "¡Genial! El interés compuesto es cuando ganas interés tanto en tu inversión original como en el interés ganado previamente - ¡es increíblemente poderoso!",
+        compoundInterestIncorrect: "¡No del todo! El interés compuesto es especial porque es interés ganado tanto en el principal como en el interés anterior, haciendo que tu dinero crezca más rápido.",
+        financialGoalsCorrect: "¡Excelente! Las buenas metas financieras son específicas, medibles y con límite de tiempo. Por ejemplo: 'Ahorrar €500 en 6 meses' es mucho mejor que 'ahorrar dinero'.",
+        financialGoalsIncorrect: "¡No del todo! Las buenas metas financieras necesitan ser específicas, medibles y con límite de tiempo en lugar de vagas o imposibles de lograr.",
 
         // AI Assistant
         aiFinancialAssistant: "Asistente Financiero AI",
@@ -589,7 +892,7 @@ export const translations = {
 
     ca: {
         // Authentication
-        welcome: "Benvingut a FinanQuest!",
+        welcome: "Benvingut a FinCat!",
         signInMessage: "Inicia sessió o crea un compte per començar la teva aventura d'aprenentatge financer",
         login: "Iniciar Sessió",
         createAccount: "Crear Compte",
@@ -818,6 +1121,12 @@ export const translations = {
         needSixtyPercent: "😔 Necessites 60% per aprovar. Prova d'estudiar més!",
         earned: "guanyat",
         close: "Tancar",
+        
+        // New quiz flow translations
+        confirmAnswer: "Confirmar Resposta",
+        yourAnswer: "La teva resposta:",
+        correctAnswer: "Resposta correcta:",
+        explanation: "Explicació",
 
         // Additional quiz questions
         bestSavingStrategy: "Quina és la millor estratègia per estalviar diners?",
@@ -859,6 +1168,153 @@ export const translations = {
         interestEarning: "Diners que guanyes treballant",
         interestCost: "Cost de demanar diners prestats",
         interestAccount: "Un tipus de compte d'estalvis",
+        
+        // Emergency Fund quiz translations
+        emergencyFund: "Què és un fons d'emergència?",
+        emergencyFundVacation: "Diners per a vacances",
+        emergencyFundCorrect: "Diners per a despeses inesperades",
+        emergencyFundShopping: "Diners per a compres",
+        emergencyFundAmount: "Quant hauries de tenir en un fons d'emergència?",
+        oneMonth: "1 mes de despeses",
+        threeToSixMonths: "3-6 mesos de despeses",
+        oneYear: "1 any de despeses",
+        
+        // Credit Score quiz translations
+        creditScore: "Quins factors afecten més la teva puntuació de crèdit?",
+        bankBalance: "El teu saldo bancari",
+        paymentHistory: "Historial de pagaments i utilització de crèdit",
+        incomeLevel: "El teu nivell d'ingressos",
+        
+        // New comprehensive quiz translations
+        // 50/30/20 Budgeting Rule
+        budgeting503020: "Regla de Pressupost 50/30/20",
+        whatIs503020Rule: "Què és la regla de pressupost 50/30/20?",
+        fiftyNeeds: "50% necessitats, 30% desitjos, 20% estalvis",
+        fiftyWants: "50% desitjos, 30% necessitats, 20% estalvis",
+        fiftySavings: "50% estalvis, 30% necessitats, 20% desitjos",
+        classifyHousing: "En la regla 50/30/20, on pertany el cost de lloguer/habitatge?",
+        needsCategory: "Necessitats (50%)",
+        wantsCategory: "Desitjos (30%)",
+        savingsCategory: "Estalvis (20%)",
+        classifyDining: "En la regla 50/30/20, on pertany menjar fora?",
+        
+        // Investment & Compound Interest
+        investmentCompound: "Inversió i Interès Compost",
+        savingVsInvesting: "Quina és la principal diferència entre estalviar i invertir?",
+        savingRisk: "Estalviar té més risc que invertir",
+        investingGrowth: "Invertir ofereix potencial per a major creixement a llarg termini",
+        noSecondDifference: "No hi ha diferència significativa",
+        compoundGrowth: "Si inverteixes €1000 amb 7% de retorn anual, aproximadament quant tindràs després de 20 anys amb interès compost?",
+        twothousand400: "€2,400",
+        threethousand870: "€3,870",
+        fivethousand: "€5,000",
+        startInvestingWhen: "Quan és el millor moment per començar a invertir?",
+        whenRich: "Quan et facis ric",
+        asEarlyAsPossible: "El més aviat possible per beneficiar-se de l'interès compost",
+        beforeRetirement: "Només uns anys abans de jubilar-se",
+        
+        // Time Planning
+        timePlanning: "Planificació Financera Temporal",
+        shortTermGoal: "Quin d'aquests és un objectiu financer a curta durada (menys d'1 any)?",
+        buyingPhone: "Estalviar per a un telèfon nou",
+        buyingHouse: "Comprar una casa",
+        retirement: "Planificació per a la jubilació",
+        mediumTermGoal: "Quin d'aquests és un objectiu financer a mitjana durada (1-5 anys)?",
+        vacationFund: "Crear un fons de vacances",
+        carPurchase: "Estalviar per a un cotxe",
+        collegeEducation: "Estalviar per a educació universitària",
+        longTermGoal: "Quin d'aquests és un objectiu financer a llarga durada (5+ anys)?",
+        homeDownPayment: "Estalviar per a l'entrada d'una casa",
+        retirementSaving: "Estalvis per a la jubilació",
+        
+        // Basic Financial Concepts
+        financialConcepts: "Conceptes Financers Bàsics",
+        whatIsLiquidity: "Què significa 'liquiditat' en finances?",
+        moneyInBank: "Quants diners tens al banc",
+        howQuicklyConvertToCash: "Què tan ràpid es pot convertir un actiu en efectiu",
+        totalWealth: "La teva riquesa total",
+        positiveBalance: "Què significa tenir un balanç financer positiu?",
+        incomeGreaterThanExpenses: "Els teus ingressos són majors que les teves despeses",
+        havingCredit: "Tenir accés a targetes de crèdit",
+        noDebt: "No tenir deutes",
+        responsibleConsumption: "Quin és el principi clau del consum responsable?",
+        buyEverything: "Comprar tot el que vulguis",
+        spendWithinMeans: "Gastar dins les teves possibilitats i considerar l'impacte a llarg termini",
+        alwaysBuyCheapest: "Sempre comprar l'opció més barata",
+        
+        // Feedback translations
+        correct: "Correcte!",
+        incorrect: "No del tot!",
+        
+        // Quiz explanation translations
+        whatIsBudgetCorrect: "Excel·lent! Un pressupost és efectivament un pla per gastar diners. T'ajuda a assignar els teus ingressos a diferents categories i mantenir-te en el camí cap a les teves metes financeres.",
+        whatIsBudgetIncorrect: "No del tot! Un pressupost és un pla per gastar diners, no un compte bancari o targeta de crèdit. T'ajuda a gestionar les teves finances de manera efectiva.",
+        budgetFirstStepCorrect: "Perfect! Rastrejar els teus ingressos i despeses és la base de qualsevol bon pressupost. Necessites saber d'on ve el teu diners i on va.",
+        budgetFirstStepIncorrect: "No del tot! Abans de prendre decisions financeres, primer has de rastrejar els teus ingressos i despeses per entendre la teva situació financera actual.",
+        savingsPercentageCorrect: "Perfect! Els experts financers recomanen estalviar del 10-20% dels teus ingressos. Aquest rang permet tant estalvis d'emergència com metes financeres a llarg termini.",
+        savingsPercentageIncorrect: "No exactament! Encara que qualsevol estalvi és bo, els experts recomanen el 10-20% dels teus ingressos. Això proporciona un bon equilibri entre necessitats actuals i seguretat futura.",
+        
+        bestSavingStrategyCorrect: "Excel·lent! 'Pagar-te a tu primer' significa estalviar diners abans de gastar-los en altres coses. Això assegura que construeixis estalvis de manera consistent.",
+        bestSavingStrategyIncorrect: "No del tot! La millor estratègia és 'pagar-te a tu primer' - estalviar diners abans de gastar en altres coses. Això assegura hàbits d'estalvi consistents.",
+        emergencyFundAnswerCorrect: "Genial! Un fons d'emergència és específicament per a despeses inesperades com factures mèdiques, reparacions del cotxe o pèrdua de feina. És la teva xarxa de seguretat financera.",
+        emergencyFundAnswerIncorrect: "No del tot! Un fons d'emergència és per a despeses inesperades, no per a compres planificades com vacances o compres. És la teva xarxa de seguretat financera.",
+        emergencyFundAmountCorrect: "Perfect! 3-6 mesos de despeses és la mida recomanada per a un fons d'emergència. Això cobreix la majoria d'emergències financeres sense ser excessiu.",
+        emergencyFundAmountIncorrect: "No exactament! Els experts recomanen 3-6 mesos de despeses per a un fons d'emergència. Un mes podria no ser suficient, mentre que un any podria ser excessiu.",
+        
+        whatIsInterestCorrect: "Correcte! L'interès és el cost de demanar diners prestats. Quan demanes prestat, pagues interès; quan prestes o estalvies, pots guanyar interès.",
+        whatIsInterestIncorrect: "No del tot! L'interès és el cost de demanar diners prestats, no guanys de la feina o un tipus de compte. És el que pagues quan demanes prestat.",
+        debtPayoffStrategyCorrect: "Excel·lent! El mètode allau se centra a pagar primer els deutes amb les taxes d'interès més altes, estalviant més diners a llarg termini.",
+        debtPayoffStrategyIncorrect: "No del tot! El mètode allau paga primer els deutes amb taxes d'interès més altes, no els saldos més petits o deutes més nous. Això estalvia més diners.",
+        creditScoreCorrect: "Genial! L'historial de pagaments i la utilització de crèdit són els factors més importants en la teva puntuació de crèdit, representant aproximadament el 65% del càlcul.",
+        creditScoreIncorrect: "No del tot! La teva puntuació de crèdit es veu més afectada per l'historial de pagaments i la utilització de crèdit, no el saldo bancari o el nivell d'ingressos.",
+        
+        // New quiz explanations - 50/30/20 Budgeting Rule
+        whatIs503020RuleCorrect: "Excel·lent! La regla 50/30/20 assigna 50% a necessitats, 30% a desitjos i 20% a estalvis. És un marc simple per a un pressupost equilibrat.",
+        whatIs503020RuleIncorrect: "No del tot! La regla 50/30/20 suggereix 50% per a necessitats, 30% per a desitjos i 20% per a estalvis - no a l'inrevés.",
+        classifyHousingCorrect: "Correcte! Els costos d'habitatge com lloguer o hipoteca són necessitats essencials que pertanyen a la categoria del 50% de necessitats de la regla 50/30/20.",
+        classifyHousingIncorrect: "No del tot! L'habitatge és una necessitat bàsica, no un desig o estalvi. Hauria d'incloure's a la categoria del 50% de necessitats.",
+        classifyDiningCorrect: "Correcte! Menjar fora és una elecció d'estil de vida que pertany a la categoria del 30% de desitjos, a diferència de comprar aliments que seria una necessitat.",
+        classifyDiningIncorrect: "No del tot! Menjar fora es considera típicament un 'desig' en lloc d'una necessitat bàsica. Els aliments serien necessitats, però els àpats en restaurants són desitjos.",
+        
+        // Investment & Compound Interest explanations
+        savingVsInvestingCorrect: "Genial! Invertir ofereix potencial per a major creixement a llarg termini comparat amb comptes d'estalvi tradicionals, encara que vé amb més risc.",
+        savingVsInvestingIncorrect: "No del tot! Invertir típicament ofereix major potencial de creixement que estalviar, i estalviar en realitat té menor risc que invertir.",
+        compoundGrowthCorrect: "Excel·lent! Amb 7% de retorn anual, €1000 creix a aproximadament €3,870 després de 20 anys gràcies a l'interès compost - guanyant interès sobre el teu interès.",
+        compoundGrowthIncorrect: "No del tot! L'interès compost és poderós - €1000 al 7% es converteix en aproximadament €3,870 després de 20 anys, molt més del que proporcionaria l'interès simple.",
+        startInvestingWhenCorrect: "Perfect! Començar aviat maximitza el poder de l'interès compost. Fins i tot petites quantitats invertides aviat poden créixer significativament amb el temps.",
+        startInvestingWhenIncorrect: "No del tot! El temps és el teu major actiu en les inversions. Començar aviat, fins i tot amb petites quantitats, permet que l'interès compost faci la seva màgia.",
+        
+        // Time Planning explanations
+        shortTermGoalCorrect: "Correcte! Un telèfon nou és típicament una meta a curt termini que pot aconseguir-se dins d'un any amb estalvi enfocat.",
+        shortTermGoalIncorrect: "No del tot! Estalviar per a un telèfon és usualment una meta a curt termini (menys d'1 any), mentre que cases i jubilació són metes a molt més llarg termini.",
+        mediumTermGoalCorrect: "Excel·lent! La compra d'un cotxe típicament pren d'1-5 anys de planificació i estalvi, fent-la una meta financera a mig termini perfecta.",
+        mediumTermGoalIncorrect: "No del tot! Estalviar per a un cotxe típicament pren d'1-5 anys, fent-la una meta a mig termini en lloc de curt o llarg termini.",
+        longTermGoalCorrect: "Perfect! Els estalvis per a la jubilació són definitivament una meta a llarg termini que requereix dècades de planificació i contribucions consistents.",
+        longTermGoalIncorrect: "No del tot! Els estalvis per a la jubilació requereixen dècades de planificació, fent-la una meta a llarg termini (5+ anys, sovint 20-40 anys).",
+        
+        // Basic Financial Concepts explanations
+        whatIsLiquidityCorrect: "Correcte! La liquiditat es refereix a què tan ràpida i fàcilment un actiu pot convertir-se en efectiu sense perdre valor significatiu.",
+        whatIsLiquidityIncorrect: "No del tot! La liquiditat és sobre què tan ràpid els actius poden convertir-se en efectiu, no sobre riquesa total o saldos bancaris específicament.",
+        positiveBalanceCorrect: "Genial! Un balanç financer positiu significa que els teus ingressos excedeixen les teves despeses, permetent-te estalviar i construir riquesa.",
+        positiveBalanceIncorrect: "No del tot! Un balanç positiu específicament significa ingressos majors que despeses, no només tenir accés a crèdit o estar lliure de deutes.",
+        responsibleConsumptionCorrect: "Excel·lent! El consum responsable significa gastar dins les teves possibilitats mentre consideres l'impacte a llarg termini de les teves decisions financeres.",
+        responsibleConsumptionIncorrect: "No del tot! El consum responsable és sobre gastar sàviament dins els teus mitjans, no comprar tot o sempre triar l'opció més barata.",
+        
+        // Missing Investment Basics Explanations
+        whatIsInvestingCorrect: "Genial! Invertir significa comprar actius com accions, bons o immobles per fer créixer la riquesa amb el temps, en lloc de només estalviar en un compte bancari.",
+        whatIsInvestingIncorrect: "No del tot! Invertir és sobre comprar actius per fer créixer la riquesa amb el temps, no només estalviar diners o gastar en articles de luxe.",
+        riskRewardCorrect: "Perfect! En les inversions, les inversions de major risc típicament ofereixen majors recompenses potencials, però també majors pèrdues potencials.",
+        riskRewardIncorrect: "No del tot! De fet hi ha una relació entre risc i recompensa - les inversions de major risc usualment ofereixen majors retorns potencials.",
+        diversificationCorrect: "Excel·lent! La diversificació significa distribuir les teves inversions entre diferents actius per reduir el risc - no posis tots els ous en una cistella!",
+        diversificationIncorrect: "No del tot! La diversificació és sobre distribuir inversions entre diferents actius, no concentrar-se en un tipus o comprar coses cares.",
+        
+        // Missing Money Management Explanations
+        needsVsWantsCorrect: "Perfect! El menjar bàsic i l'habitatge són necessitats fonamentals necessàries per a la supervivència, a diferència dels desitjos que són bons de tenir però no essencials.",
+        needsVsWantsIncorrect: "No del tot! Les necessitats són articles essencials per a la supervivència com menjar i habitatge, mentre que els telèfons últims i roba de dissenyador són desitjos.",
+        compoundInterestCorrect: "Genial! L'interès compost és quan guanyes interès tant en la teva inversió original com en l'interès guanyat prèviament - és increïblement poderós!",
+        compoundInterestIncorrect: "No del tot! L'interès compost és especial perquè és interès guanyat tant en el principal com en l'interès anterior, fent que els teus diners creixin més ràpid.",
+        financialGoalsCorrect: "Excel·lent! Les bones metes financeres són específiques, mesurables i amb límit de temps. Per exemple: 'Estalviar €500 en 6 mesos' és molt millor que 'estalviar diners'.",
+        financialGoalsIncorrect: "No del tot! Les bones metes financeres necessiten ser específiques, mesurables i amb límit de temps en lloc de vagues o impossibles d'assolir.",
 
         // AI Assistant
         aiFinancialAssistant: "Assistent Financer AI",
